@@ -4,6 +4,8 @@
 [![Python Version](https://img.shields.io/pypi/pyversions/seed-farmer.svg)](https://pypi.org/project/seed-farmer/)
 [![License](https://img.shields.io/pypi/l/seed-farmer)](https://github.com/awslabs/seed-farmer/blob/main/LICENSE)
 
+# ARCHIVED 2026-12-02
+
 Seed-Farmer (seedfarmer) is an opensource orchestration tool modeled after [GitOps deployments](https://www.gitops.tech/). It has a CommandLine Interface (CLI) and is based in Python.
 
 Please see our [SeedFarmer Documentation](https://seed-farmer.readthedocs.io/en/latest/).
